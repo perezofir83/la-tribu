@@ -325,7 +325,7 @@ body.on-dark .nav{color:var(--cream-soft)}
       <span class="big">$370,000 <span style="font-size:.3em;font-family:var(--body);letter-spacing:.1em">MXN</span></span>
     </div>
     <div class="compare">
-      <div><span class="muted" data-es="Lo que recibe cada familia">What each family gets</span><b data-es="≈ 1,275–1,590 m²">≈ 1,275–1,590 m²</b></div>
+      <div><span class="muted" data-es="Lo que recibe cada familia">What each family gets</span><b data-es="≈ 1,275–1,624 m²">≈ 1,275–1,624 m²</b></div>
       <div><span class="muted" data-es="Valor de la hectárea completa">Price of the whole hectare</span><b>$2,500,000 MXN*</b></div>
     </div>
     <p class="lead" style="max-width:56ch" data-es="Hoy es muy difícil encontrar en esta zona terrenos de estas dimensiones, con vista al mar y a este precio.">Today it is very hard to find lots of this size, with a sea view and at this price, in this area.</p>
@@ -437,8 +437,8 @@ body.on-dark .nav{color:var(--cream-soft)}
   // Seven lots + school on the plan
   var plan=document.getElementById('plan');
   var html='';
-  // lot areas from the Zapotal plan (layout A v4, Dec 2026): perezofir83.github.io/tribu-school/plano-lotes-caminos.pdf
-  var AREAS=['1,275','1,333','1,278','1,280','1,590','1,281','1,508'];
+  // lot areas from the Zapotal plan (Dec 2 2026): perezofir83.github.io/tribu-school/plano-lotes-caminos.pdf
+  var AREAS=['1,275','1,333','1,423','1,358','1,305','1,280','1,624'];
   for(var i=1;i<=7;i++){
     var sea=i<=6;
     html+='<div class="lot"><span class="n">'+i+'</span><span class="sz">≈ '+AREAS[i-1]+' m²</span>'+
