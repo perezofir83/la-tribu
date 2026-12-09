@@ -54,7 +54,7 @@ function mail_(lang, name) {
             'Se venden por orden de llegada: quien aparta primero, elige primero'],
     th: ['Lote', 'Superficie', 'Precio', 'Vista al mar'],
     links: [['La presentación del proyecto', LINKS.deck], ['El terreno en 3D', LINKS.sim], ['El plano con las medidas', LINKS.plan], ['Ubicación en Google Maps', LINKS.maps]],
-    seeH: 'Para conocer el proyecto', next: 'Responde este correo para agendar una visita al terreno o para cualquier pregunta.',
+    seeH: 'Para conocer el proyecto', next: 'Te enviaremos un mensaje por WhatsApp para saber si quieres venir a conocer el terreno. También puedes responder este correo con cualquier pregunta.',
     note: 'Algunos terrenos ya están apartados. Te confirmamos cuáles siguen disponibles cuando nos escribas.',
     bye: 'Un abrazo,<br>La Tribu',
   } : {
@@ -66,7 +66,7 @@ function mail_(lang, name) {
             'First come, first served: whoever reserves first, chooses first'],
     th: ['Lot', 'Area', 'Price', 'Sea view'],
     links: [['The project presentation', LINKS.deck], ['The land in 3D', LINKS.sim], ['The plan with all measurements', LINKS.plan], ['Location on Google Maps', LINKS.maps]],
-    seeH: 'To see the project', next: 'Reply to this e-mail to book a visit to the land or to ask anything.',
+    seeH: 'To see the project', next: 'We will send you a WhatsApp message to see if you would like to come and visit the land. You can also reply to this e-mail with any question.',
     note: 'Some lots are already reserved. We will confirm which ones are still available when you write to us.',
     bye: 'Warm regards,<br>La Tribu',
   };
