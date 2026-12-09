@@ -9,7 +9,7 @@ const OWNER = Session.getEffectiveUser().getEmail();
 const LINKS = {
   deck: 'https://escuelalatribu.xyz/familias/',
   sim: 'https://perezofir83.github.io/tribu-school/',
-  plan: 'https://perezofir83.github.io/tribu-school/plano-lotes-caminos.pdf',
+  plan: 'https://perezofir83.github.io/tribu-school/plano-lotes.pdf',
   maps: 'https://www.google.com/maps/search/?api=1&query=15.68565,-96.576264',
 };
 const LOTS = [[1, 1275, 370000, 'sí'], [2, 1333, 370000, 'sí'], [3, 1423, 370000, 'sí'], [4, 1358, 370000, 'sí'],
