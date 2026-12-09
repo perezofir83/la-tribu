@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terrenos en Zapotal — La Tribu</title>
+  <meta name="description" content="Terrenos de 1,275 a 1,624 m² en Zapotal, Oaxaca, junto al nuevo centro de aprendizaje La Tribu. Deja tus datos y te enviamos toda la información.">
+  <meta property="og:title" content="Terrenos en Zapotal — La Tribu">
+  <meta property="og:description" content="Terrenos de 1,275 a 1,624 m², de $315,000 a $370,000 MXN, la mayoría con vista al mar.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://escuelalatribu.xyz/assets/img/sendero-mar.jpg">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <style>
+    .lots { width: 100%; border-collapse: collapse; margin: 8px 0 0; font-size: 16px; }
+    .lots th, .lots td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--color-line); }
+    .lots th { font-family: var(--font-ui); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 500; color: var(--color-ink-soft); }
+    .lt-lang { display: flex; gap: 4px; margin-left: auto; }
+    .lt-lang button { font: 500 13px var(--font-ui); color: var(--color-ink-soft); padding: 5px 9px; border-radius: 999px; background: none; border: 0; cursor: pointer; }
+    .lt-lang button[aria-current="true"] { background: var(--color-ink); color: var(--color-bg); }
+    [data-l="en"] { display: none; }
+    html { scroll-behavior: smooth; }
+    #lead-form { scroll-margin-top: 84px; }
+    @media (max-width: 640px) {
+      .hero--short { min-height: 0; height: auto; padding: 56px 0 48px; }
+      .hero__content h1 { font-size: 36px; }
+      .hero__content .lead { margin-bottom: 24px; }
+      .section { padding: 40px 0; }
+      .landing { gap: 32px; }
+      .landing__points { margin: 16px 0 0; }
+      .form-card { padding: 24px 20px; border-radius: 20px; }
+      .form-card h2 { font-size: 26px !important; }
+      .field input { height: 50px; font-size: 16px; }   /* 16px stops iPhone zoom on focus */
+      .btn--block { min-height: 54px; }
+    }
+    html[lang="en"] [data-l="es"] { display: none; }
+    html[lang="en"] [data-l="en"] { display: revert; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="../" aria-label="La Tribu">
+        <img src="../assets/img/logo.png" alt="" width="40" height="32">
+        <span>La Tribu</span>
+      </a>
+      <nav class="lang lt-lang" aria-label="Idioma / Language">
+        <button type="button" data-set="es" aria-current="true">ES</button>
+        <button type="button" data-set="en">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--short">
+      <img class="hero__img" src="../assets/img/sendero-mar.jpg" alt="">
+      <div class="hero__content">
+        <p class="eyebrow"><span data-l="es">Zapotal · Oaxaca · Últimos terrenos</span><span data-l="en">Zapotal · Oaxaca · Last lots</span></p>
+        <h1><span data-l="es">Terrenos junto a La Tribu.</span><span data-l="en">Lots next to La Tribu.</span></h1>
+        <p class="lead"><span data-l="es">Deja tus datos y te enviamos por correo toda la información del proyecto.</span><span data-l="en">Leave your details and we will e-mail you all the project information.</span></p>
+        <div class="btn-row"><a class="btn btn--primary" href="#lead-form"><span data-l="es">Quiero la información</span><span data-l="en">Send me the information</span></a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container landing">
+        <div>
+          <h2><span data-l="es">Lo que ofrecemos</span><span data-l="en">What we offer</span></h2>
+          <ul class="landing__points">
+                        <li><img src="../assets/icons/chevron.png" alt=""><div><strong><span data-l="es">De $315,000 a $370,000 MXN por terreno.</span><span data-l="en">$315,000 to $370,000 MXN per lot.</span></strong><br><span data-l="es">Menos de la mitad del precio por m² de otros terrenos en la zona.</span><span data-l="en">Less than half the price per m² of other land in the area.</span></div></li>
+            <li><img src="../assets/icons/corazon.png" alt=""><div><strong><span data-l="es">La mayoría con vista al mar.</span><span data-l="en">Most lots have a sea view.</span></strong><br><span data-l="es">Seis de los siete terrenos miran al mar.</span><span data-l="en">Six of the seven lots face the sea.</span></div></li>
+            <li><img src="../assets/icons/brote.png" alt=""><div><strong><span data-l="es">Acceso cómodo.</span><span data-l="en">Easy access.</span></strong><br><span data-l="es">Camino desde la entrada hasta cada terreno.</span><span data-l="en">A road from the entrance to every lot.</span></div></li>
+            <li><img src="../assets/icons/triangulo.png" alt=""><div><strong><span data-l="es">Junto a un proyecto educativo nuevo.</span><span data-l="en">Next to a new educational project.</span></strong><br><span data-l="es">Los terrenos se venden al lado de La Tribu, el nuevo centro de aprendizaje comunitario.</span><span data-l="en">The lots are sold next to La Tribu, the new community learning center.</span></div></li>
+          </ul>
+
+        </div>
+
+        <div class="landing__form">
+          <form class="form-card form" id="lead-form" novalidate>
+            <div>
+              <h2 style="font-size:30px;margin-bottom:4px"><span data-l="es">Recibe la información</span><span data-l="en">Get the information</span></h2>
+              <p class="muted" style="margin:0"><span data-l="es">Te enviamos por correo la presentación, el terreno en 3D, el plano y la ubicación.</span><span data-l="en">We will e-mail you the presentation, the 3D view, the plan and the location.</span></p>
+            </div>
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+            <input type="hidden" name="lang" value="es">
+            <div class="field">
+              <label for="nombre"><span data-l="es">Tu nombre</span><span data-l="en">Your name</span> <span class="req">*</span></label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="email"><span data-l="es">Tu correo</span><span data-l="en">Your e-mail</span> <span class="req">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="whatsapp">WhatsApp</label>
+                <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="+52 …">
+              </div>
+            </div>
+            <label class="form__consent">
+              <input type="checkbox" name="consentimiento" required checked>
+              <span><span data-l="es">Acepto que usen mis datos solo para enviarme información sobre los terrenos. No se comparten con nadie.</span><span data-l="en">I agree that my details are used only to send me information about the lots. They are not shared with anyone.</span></span>
+            </label>
+            <button class="btn btn--primary btn--block" type="submit"><span data-l="es">Enviarme la información</span><span data-l="en">Send me the information</span></button>
+            <div class="form__status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p style="margin:0;font-size:14px">© 2026 La Tribu · Zapotal, Oaxaca · <a href="../">escuelalatribu.xyz</a></p>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    // Google Apps Script web app that saves the lead and e-mails the project details (apps-script/terrenos-leads).
+    var ENDPOINT = 'https://script.google.com/macros/s/AKfycbynahE3_IkDUDbvl5sGLS9NxPXxG0cFwy0m1i665YoGWjcRPCm4jK7QFaEh1xEcHVb3/exec';
+    var MSG = {
+      es: { ok: '¡Listo! Te enviamos la información a tu correo. Si no la ves en unos minutos, revisa la carpeta de spam.',
+            invalid: 'Revisa los campos marcados.', fail: 'No pudimos enviar el formulario. Inténtalo otra vez en un momento.', sending: 'Enviando…' },
+      en: { ok: 'Done! We sent the information to your e-mail. If you do not see it in a few minutes, check your spam folder.',
+            invalid: 'Please check the marked fields.', fail: 'We could not send the form. Please try again in a moment.', sending: 'Sending…' }
+    };
+    var html = document.documentElement, form = document.getElementById('lead-form'), status = form.querySelector('.form__status');
+    var lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';   // Spanish by default; ?lang=en for English
+    function setLang(l) {
+      lang = l; html.lang = l === 'en' ? 'en' : 'es-MX';
+      form.lang.value = l;
+      document.querySelectorAll('.lt-lang button').forEach(function (b) { b.setAttribute('aria-current', b.dataset.set === l); });
+      document.querySelectorAll('option[data-es]').forEach(function (o) { o.textContent = o.dataset[l]; });
+      document.title = l === 'en' ? 'Lots in Zapotal — La Tribu' : 'Terrenos en Zapotal — La Tribu';
+    }
+    document.querySelectorAll('.lt-lang button').forEach(function (b) { b.onclick = function () { setLang(b.dataset.set); }; });
+    setLang(lang);
+    function show(state, text) { status.dataset.state = state; status.textContent = text; }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (form.botcheck.checked) return;
+      var ok = true;
+      form.querySelectorAll('[required]').forEach(function (el) {
+        var f = el.closest('.field'), v = el.checkValidity(); if (f) f.classList.toggle('is-invalid', !v); if (!v) ok = false;
+      });
+      form.querySelector('.form__consent').style.color = form.consentimiento.checked ? '' : 'var(--color-error)';
+      if (!ok) return show('error', MSG[lang].invalid);
+      var btn = form.querySelector('button[type=submit]'), label = btn.innerHTML;
+      btn.disabled = true; btn.textContent = MSG[lang].sending;
+      var data = new URLSearchParams(new FormData(form)); data.append('origen', document.referrer || 'directo');
+      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: data })
+        .then(function () { show('success', MSG[lang].ok); form.reset(); form.lang.value = lang; form.consentimiento.checked = true; })
+        .catch(function () { show('error', MSG[lang].fail); })
+        .finally(function () { btn.disabled = false; btn.innerHTML = label; });
+    });
+  })();
+  </script>
+</body>
+</html>
