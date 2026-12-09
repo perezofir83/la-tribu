@@ -5,6 +5,7 @@
  * Deploy: Deploy > New deployment > Web app · Execute as: Me · Who has access: Anyone.
  */
 const SHEET_ID = '1E_hjV-9xmYaacfctB90ZRwSkF7nVairkBW0fgtGP9VY';
+const DAILY_CAP = 40;                                            // max form sends per day (Gmail limit ~100)
 const OWNER = Session.getEffectiveUser().getEmail();
 const LINKS = {
   deck: 'https://escuelalatribu.xyz/familias/',
@@ -20,11 +21,21 @@ function doPost(e) {
   if (p.botcheck) return out_({ ok: true });                       // honeypot
   const name = clean_(p.nombre, 80), email = clean_(p.email, 120), phone = clean_(p.whatsapp, 40);
   const lang = p.lang === 'en' ? 'en' : 'es';
+  if (/https?:|www\.|\.(com|net|org|xyz|ru|io|ly)\b|\//i.test(name)) return out_({ ok: false, error: 'invalid' }); // no links in the name
   if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return out_({ ok: false, error: 'invalid' });
+  // Abuse limits: one e-mail per address per 6 h, and at most DAILY_CAP sends per day in total.
+  const cache = CacheService.getScriptCache(), key = 'e:' + email.toLowerCase();
+  if (cache.get(key)) return out_({ ok: true });                   // already sent today: answer OK, send nothing
+  const props = PropertiesService.getScriptProperties();
+  const day = Utilities.formatDate(new Date(), 'America/Mexico_City', 'yyyy-MM-dd');
   const lock = LockService.getScriptLock(); lock.tryLock(10000);
   try {
+    const n = props.getProperty('d:' + day) === null ? 0 : Number(props.getProperty('d:' + day));
+    if (n >= DAILY_CAP) return out_({ ok: false, error: 'busy' });
+    props.setProperty('d:' + day, String(n + 1));
+    cache.put(key, '1', 21600);
     SpreadsheetApp.openById(SHEET_ID).getSheets()[0]
-      .appendRow([new Date(), name, email, phone ? "'" + phone : '', lang, p.origen || '']);
+      .appendRow([new Date(), safe_(name), safe_(email), phone ? "'" + phone : '', lang, p.origen || '']);
   } finally { lock.releaseLock(); }
   const m = mail_(lang, name);
   GmailApp.sendEmail(email, m.subject, m.text, { htmlBody: m.html, name: 'La Tribu · Terrenos Zapotal', replyTo: OWNER });
@@ -39,6 +50,7 @@ function doGet() { return out_({ ok: true, service: 'terrenos-leads' }); }
 /** Run once from the editor to give the script permission to use Gmail and Sheets. */
 function authorize() { SpreadsheetApp.openById(SHEET_ID).getName(); GmailApp.getAliases(); }
 
+function safe_(v) { return /^[=+\-@]/.test(v) ? "'" + v : v; }  // stop formula injection in the sheet
 function clean_(v, n) { return String(v || '').replace(/[<>]/g, '').trim().slice(0, n); }
 function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function money_(v) { return '$' + v.toLocaleString('en-US') + ' MXN'; }
